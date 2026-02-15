@@ -1,0 +1,7 @@
+{
+  "databaseUrl": {
+    "ssl": {
+      "rejectUnauthorized": false
+    }
+  }
+}
