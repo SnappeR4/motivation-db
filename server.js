@@ -10,6 +10,7 @@ const importantLinesRoutes = require('./routes/importantLines');
 const reflectionRoutes = require('./routes/reflections');
 const streakRoutes = require('./routes/streaks');
 const dashboardRoutes = require('./routes/dashboard');
+const userRoutes = require('./routes/users');
 const errorHandler = require('./middleware/errorHandler');
 
 const app = express();
@@ -34,6 +35,7 @@ app.use('/api', limiter);
 // Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/tasks', taskRoutes);
+app.use('/api/users', userRoutes);
 app.use('/api/important-lines', importantLinesRoutes);
 app.use('/api/reflections', reflectionRoutes);
 app.use('/api/streaks', streakRoutes);
